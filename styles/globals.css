@@ -1,0 +1,36 @@
+html, body, #__next { height: 100%; }
+body {
+	margin: 0;
+	font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, Noto Sans;
+	background: linear-gradient(135deg, #3b82f6 0%, #a5b4fc 100%);
+	color: #0f172a;
+}
+.card {
+	background: rgba(255,255,255,0.85);
+	border: 1px solid #e5e7eb;
+	border-radius: 16px;
+	padding: 16px;
+	box-shadow: 0 4px 24px rgba(164, 164, 255, 0.12);
+}
+.btn {
+	border-radius: 12px;
+	border: 1px solid #e5e7eb;
+	padding: 8px 12px;
+	background: linear-gradient(90deg, #3b82f6 0%, #a5b4fc 100%);
+	color: #fff;
+	cursor: pointer;
+	transition: box-shadow 0.2s;
+	box-shadow: 0 2px 8px rgba(164, 164, 255, 0.08);
+}
+.btn.primary {
+	background: linear-gradient(90deg, #a5b4fc 0%, #3b82f6 100%);
+	color: #fff;
+	border-color: #3b82f6;
+}
+.btn:hover {
+	box-shadow: 0 4px 16px rgba(164, 164, 255, 0.16);
+	opacity: 0.95;
+}
+input, select { border:1px solid #e5e7eb; border-radius:12px; padding:8px; }
+table { border-collapse: collapse; }
+th, td { border-bottom:1px solid #e5e7eb; padding:8px 0; text-align:left; }
